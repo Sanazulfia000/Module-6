@@ -15,6 +15,12 @@ To write a Python program that demonstrates class inheritance by creating a pare
 
 ## 💻 PROGRAM:
 
+<img width="752" height="451" alt="image" src="https://github.com/user-attachments/assets/a2d7f223-03d5-44dc-b478-2503458a5ed6" />
+
+
 ## OUTPUT
 
+<img width="632" height="340" alt="image" src="https://github.com/user-attachments/assets/4119c5c8-49d9-46c2-b573-2718f28695e8" />
+
 ## RESULT
+Thus, the Python program to demonstrate method overriding using a parent class Fish and a child class Shark that overrides the type() method was written and executed successfully.
