@@ -29,7 +29,12 @@ To create an **abstract class** named `Shape` with an **abstract method** `calcu
 ---
 
 ## 💻 Program
+<img width="878" height="885" alt="image" src="https://github.com/user-attachments/assets/7ef78d53-9e45-4c5c-84bd-a317f136ac62" />
+
 
 ## Output
 
+<img width="916" height="340" alt="image" src="https://github.com/user-attachments/assets/08833e1b-8068-4843-9722-4668510d2ab1" />
+
 ## Result
+Thus, the Python program to create an abstract class Shape with an abstract method calculate_area() and implement it in the subclasses Rectangle and Circle was written and executed successfully.
